@@ -117,7 +117,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-Created by Your Name – [sainath.rahul2004@gmail.com](mailto:sainath.rahul2004@gmail.com)  
+Created by – [sainath.rahul2004@gmail.com](mailto:sainath.rahul2004@gmail.com)  
 Find me on GitHub: [https://github.com/Sainathrahul22](https://github.com/Sainathrahul22)  
 
 
