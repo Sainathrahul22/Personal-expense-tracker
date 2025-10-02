@@ -80,9 +80,13 @@ WSGI_APPLICATION = "expense_tracker_project.wsgi.application"
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
 DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / "db.sqlite3",
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'expense_db',
+        'USER': 'expense_user',
+        'PASSWORD': 'mypassword123',  # the password you set
+        'HOST': 'localhost',
+        'PORT': '5432',
     }
 }
 
